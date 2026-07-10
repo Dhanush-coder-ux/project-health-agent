@@ -1,0 +1,107 @@
+{
+  "project_name": "Zycus - UniSan S2P Implementation",
+  "source_file": "tmpfp1n979o.xlsx",
+  "rag_status": "AMBER",
+  "risk_score": 47.2,
+  "confidence_score": 72.1,
+  "project_completion": 0.44,
+  "primary_risk_drivers": [
+    "Schedule Risk: 11% of 383 scheduled tasks are Red schedule-health, 2% Yellow; avg schedule variance -2.0 days; blended with project-level Schedule Health / At Risk assessment from Summary sheet.",
+    "Task Health Risk: At-risk tasks 0.0%, on-hold 0.0%, task-level RAG Red 0.0%, Yellow 0.0%; blended with project-level 'At Risk' assessment from Summary sheet.",
+    "Critical Task Risk: 62% of 50 critical tasks incomplete; 4% flagged red/unhealthy."
+  ],
+  "executive_summary": "Project Zycus - UniSan S2P Implementation is currently at AMBER risk with a score of 47.2/100, indicating moderate risk. The project's schedule health is a key concern, with 11% of scheduled tasks at red status and an average schedule variance of -2.0 days. Despite this, task health and critical task completion rates are relatively stable, suggesting that the project's overall health is precarious but not yet critical.",
+  "recommended_actions": [
+    "Address schedule risk - 11% of 383 scheduled tasks are Red schedule-health, 2% Yellow; avg schedule variance -2.0 days; blended with project-level Schedule Health / At Risk assessment from Summary sheet.",
+    "Address task health risk - At-risk tasks 0.0%, on-hold 0.0%, task-level RAG Red 0.0%, Yellow 0.0%; blended with project-level 'At Risk' assessment from Summary sheet.",
+    "Address critical task risk - 62% of 50 critical tasks incomplete; 4% flagged red/unhealthy."
+  ],
+  "signal_scores": {
+    "schedule_risk": {
+      "score": 51.3,
+      "weight": 0.25,
+      "available": true,
+      "evidence": "11% of 383 scheduled tasks are Red schedule-health, 2% Yellow; avg schedule variance -2.0 days; blended with project-level Schedule Health / At Risk assessment from Summary sheet."
+    },
+    "milestone_risk": {
+      "score": 0.0,
+      "weight": 0.15,
+      "available": false,
+      "evidence": "No milestone-flagged tasks found."
+    },
+    "blocker_dependency_risk": {
+      "score": 0.0,
+      "weight": 0.2,
+      "available": false,
+      "evidence": "No comments available to detect blockers/dependencies."
+    },
+    "task_health_risk": {
+      "score": 50.0,
+      "weight": 0.15,
+      "available": true,
+      "evidence": "At-risk tasks 0.0%, on-hold 0.0%, task-level RAG Red 0.0%, Yellow 0.0%; blended with project-level 'At Risk' assessment from Summary sheet."
+    },
+    "critical_task_risk": {
+      "score": 33.0,
+      "weight": 0.1,
+      "available": true,
+      "evidence": "62% of 50 critical tasks incomplete; 4% flagged red/unhealthy."
+    },
+    "stakeholder_sentiment_risk": {
+      "score": 0.0,
+      "weight": 0.15,
+      "available": false,
+      "evidence": "No comments/status text available to analyze."
+    },
+    "budget_risk": {
+      "score": 0.0,
+      "weight": 0.1,
+      "available": false,
+      "evidence": "No real budget/cost data present in source file - signal excluded, not fabricated."
+    }
+  },
+  "ai_extracted_signals": {
+    "blockers": [],
+    "dependency_risks": [],
+    "stakeholder_sentiment": "UNKNOWN",
+    "sentiment_score": 50,
+    "urgency": "LOW",
+    "risk_themes": [],
+    "source_comment_count": 0,
+    "method": "fallback"
+  },
+  "project_metrics": {
+    "total_tasks": 383,
+    "not_started": 192,
+    "in_progress": 42,
+    "completed": 149,
+    "on_hold": 0,
+    "at_risk_tasks": 0,
+    "critical_tasks": 50,
+    "milestone_tasks": 0,
+    "pct_complete": 0.44,
+    "project_start_date": "2026-02-11T00:00:00",
+    "project_end_date": "2026-10-09T00:00:00",
+    "todays_date": "2026-07-02T00:00:00"
+  },
+  "data_quality": {
+    "total_rows": 383,
+    "usable_rows": 383,
+    "excel_error_cells": 0,
+    "unparseable_cells": 1532,
+    "missing_key_fields": {
+      "task_name": 0,
+      "status": 0,
+      "completion": 0,
+      "start_date": 0,
+      "end_date": 0
+    },
+    "duplicate_rows": 4,
+    "parse_warnings": [
+      "Detected 4 duplicate task rows (kept, flagged only)."
+    ],
+    "completeness_ratio": 1.0,
+    "parse_quality_ratio": 0.892
+  },
+  "generated_at": "2026-07-10T15:12:23.845397"
+}

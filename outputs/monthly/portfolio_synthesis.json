@@ -1,0 +1,17 @@
+{
+  "project_count": 1,
+  "rag_distribution": {
+    "GREEN": 0,
+    "AMBER": 1,
+    "RED": 0
+  },
+  "trends": [
+    "Schedule risk is elevated specifically in Zycus - UniSan S2P Implementation (project-specific, not a portfolio-wide pattern)."
+  ],
+  "emerging_risks": [],
+  "attention_required": [],
+  "recommendations": [
+    "Prioritize schedule-recovery reviews for 1 project(s) showing elevated schedule risk.",
+    "Review incomplete critical-task exposure and prioritize tasks that may affect upcoming delivery milestones across 1 project(s)."
+  ]
+}

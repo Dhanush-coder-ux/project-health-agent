@@ -3,8 +3,3 @@ __pycache__/
 .env
 .venv/
 venv/
-outputs/weekly/*.json
-outputs/monthly/*.json
-outputs/monthly/*.pptx
-!outputs/weekly/.gitkeep
-!outputs/monthly/.gitkeep

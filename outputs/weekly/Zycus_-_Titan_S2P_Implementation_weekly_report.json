@@ -1,0 +1,122 @@
+{
+  "project_name": "Zycus - Titan S2P Implementation",
+  "source_file": "tmpo2dn_lau.xlsx",
+  "rag_status": "AMBER",
+  "risk_score": 49.9,
+  "confidence_score": 90.7,
+  "project_completion": 0.71,
+  "primary_risk_drivers": [
+    "Blocker Dependency Risk: 2 blocker(s) and 4 dependency risk(s) identified from comments; urgency=MEDIUM.",
+    "Stakeholder Sentiment Risk: AI-derived sentiment 'CONCERNED' (urgency=MEDIUM) from 32 comments via llm analysis; 2 blocker(s), 4 dependency risk(s) identified.",
+    "Schedule Risk: 5% of 492 scheduled tasks are Red schedule-health, 0% Yellow; avg schedule variance -11.5 days; blended with project-level Schedule Health / At Risk assessment from Summary sheet."
+  ],
+  "executive_summary": "Project Zycus - Titan S2P Implementation is currently at AMBER RAG status with a risk score of 49.9/100, indicating a high level of risk. The project faces significant blockers and dependency risks, including delayed sign-off and impacted workshop dates, as well as outstanding tasks such as JDE mapping and field mapping. Stakeholder sentiment is also CONCERNED, highlighting the need for urgent attention to mitigate these risks and ensure project success.",
+  "recommended_actions": [
+    "Address blocker dependency risk - 2 blocker(s) and 4 dependency risk(s) identified from comments; urgency=MEDIUM.",
+    "Address stakeholder sentiment risk - AI-derived sentiment 'CONCERNED' (urgency=MEDIUM) from 32 comments via llm analysis; 2 blocker(s), 4 dependency risk(s) identified.",
+    "Address schedule risk - 5% of 492 scheduled tasks are Red schedule-health, 0% Yellow; avg schedule variance -11.5 days; blended with project-level Schedule Health / At Risk assessment from Summary sheet.",
+    "Escalate and unblock the following reported item(s): Yet to recieve Sign off; Due to parallel phase 1 activities onsite workshop dates are impacted",
+    "Review cross-team dependencies flagged in comments: TBD ,depends on 66,67,68; OTK to provde Sample for processing further with Design conclusion however the complete data will be providd by or befor"
+  ],
+  "signal_scores": {
+    "schedule_risk": {
+      "score": 34.0,
+      "weight": 0.25,
+      "available": true,
+      "evidence": "5% of 492 scheduled tasks are Red schedule-health, 0% Yellow; avg schedule variance -11.5 days; blended with project-level Schedule Health / At Risk assessment from Summary sheet."
+    },
+    "milestone_risk": {
+      "score": 24.0,
+      "weight": 0.15,
+      "available": true,
+      "evidence": "20% of 10 milestones are overdue; 30% flagged red/yellow."
+    },
+    "blocker_dependency_risk": {
+      "score": 79.0,
+      "weight": 0.2,
+      "available": true,
+      "evidence": "2 blocker(s) and 4 dependency risk(s) identified from comments; urgency=MEDIUM."
+    },
+    "task_health_risk": {
+      "score": 53.5,
+      "weight": 0.15,
+      "available": true,
+      "evidence": "At-risk tasks 0.8%, on-hold 0.6%, task-level RAG Red 12.2%, Yellow 29.6%; blended with project-level 'At Risk' assessment from Summary sheet."
+    },
+    "critical_task_risk": {
+      "score": 50.0,
+      "weight": 0.1,
+      "available": true,
+      "evidence": "100% of 15 critical tasks incomplete; 0% flagged red/unhealthy."
+    },
+    "stakeholder_sentiment_risk": {
+      "score": 60.0,
+      "weight": 0.15,
+      "available": true,
+      "evidence": "AI-derived sentiment 'CONCERNED' (urgency=MEDIUM) from 32 comments via llm analysis; 2 blocker(s), 4 dependency risk(s) identified."
+    },
+    "budget_risk": {
+      "score": 0.0,
+      "weight": 0.1,
+      "available": false,
+      "evidence": "No real budget/cost data present in source file - signal excluded, not fabricated."
+    }
+  },
+  "ai_extracted_signals": {
+    "blockers": [
+      "Yet to recieve Sign off",
+      "Due to parallel phase 1 activities onsite workshop dates are impacted"
+    ],
+    "dependency_risks": [
+      "TBD ,depends on 66,67,68",
+      "OTK to provde Sample for processing further with Design conclusion however the complete data will be providd by or before July 10",
+      "JDE mapping is pending only",
+      "JDE field mapping remain to complete for PO outbound & GR Inbound"
+    ],
+    "stakeholder_sentiment": "CONCERNED",
+    "sentiment_score": 60,
+    "urgency": "MEDIUM",
+    "risk_themes": [
+      "Sign off",
+      "Workshop dates",
+      "OTK sample",
+      "JDE mapping"
+    ],
+    "source_comment_count": 32,
+    "method": "llm"
+  },
+  "project_metrics": {
+    "total_tasks": 493,
+    "not_started": 197,
+    "in_progress": 22,
+    "completed": 262,
+    "on_hold": 3,
+    "at_risk_tasks": 4,
+    "critical_tasks": 15,
+    "milestone_tasks": 10,
+    "pct_complete": 0.71,
+    "project_start_date": "2025-12-05T00:00:00",
+    "project_end_date": "2026-12-07T00:00:00",
+    "todays_date": "2026-07-02T00:00:00"
+  },
+  "data_quality": {
+    "total_rows": 493,
+    "usable_rows": 493,
+    "excel_error_cells": 0,
+    "unparseable_cells": 493,
+    "missing_key_fields": {
+      "task_name": 0,
+      "status": 0,
+      "completion": 162,
+      "start_date": 0,
+      "end_date": 0
+    },
+    "duplicate_rows": 99,
+    "parse_warnings": [
+      "Detected 99 duplicate task rows (kept, flagged only)."
+    ],
+    "completeness_ratio": 0.934,
+    "parse_quality_ratio": 0.97
+  },
+  "generated_at": "2026-07-10T14:59:18.581405"
+}
