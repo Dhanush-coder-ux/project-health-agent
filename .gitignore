@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+outputs/weekly/*.json
+outputs/monthly/*.json
+outputs/monthly/*.pptx
+!outputs/weekly/.gitkeep
+!outputs/monthly/.gitkeep
