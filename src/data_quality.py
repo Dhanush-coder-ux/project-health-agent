@@ -67,3 +67,4 @@ def analyze_data_quality(
         completeness_ratio=round(completeness_ratio, 3),
         parse_quality_ratio=round(parse_quality_ratio, 3),
     )
+# data
